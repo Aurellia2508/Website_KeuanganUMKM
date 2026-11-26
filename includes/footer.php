@@ -1,0 +1,1 @@
+</section><footer>© <?= date('Y') ?> KeuanganUMKM · Catat transaksi dengan rapi dan seimbang.</footer></main></div></body></html>
